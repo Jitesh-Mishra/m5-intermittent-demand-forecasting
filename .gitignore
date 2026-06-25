@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Mac system files
+.DS_Store
+
+# Large local data files - do not commit
+data/*.csv
+data/**/*.csv
+data/*.xlsx
+data/**/*.xlsx
+data/*.xls
+data/**/*.xls
+data/*.parquet
+data/**/*.parquet
+data/*.pkl
+data/**/*.pkl
+data/*.joblib
+data/**/*.joblib
+
+# Model artifacts
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.keras
+models/*.pt
+models/*.ckpt
+
+# Logs and temporary files
+logs/
+*.log
+
+# Secrets
+.env
+
+# Keep documentation files
+!data/README.md
+!data/**/.gitkeep
